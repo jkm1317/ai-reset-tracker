@@ -1,7 +1,7 @@
 {
   "meta": {
     "name": "AI Reset Tracker",
-    "generatedAt": "2026-11-24T15:48:29Z",
+    "generatedAt": "2026-12-19T00:21:44Z",
     "attribution": [
       "Claude event catalog adapted from https://claude-resets.com/data/resets.json (with attribution).",
       "Codex announcements curated from https://codex-resets.com/ and @thsottiaux posts; timestamps from announcement times / status IDs.",
@@ -319,11 +319,11 @@
           "reason_tags": [
             "product_launch"
           ],
-          "scope": "paid plans",
+          "scope": "Eligible Fable plans",
           "date": "2026-11-09T19:21:45Z",
           "url": "https://x.com/bcherny/status/2119873095129550880",
           "account": "bcherny",
-          "note": "Eligible paid accounts get a Fable 5.2 reset grant: Max/Ultra and premium Team/legacy seat-based Enterprise receive 1–3 by paid tenure (under 6 months: 1; 6–12 months: 2; over 12 months: 3); Pro and standard Team receive one. Each restores only Fable usage on the weekly meter; other weekly usage stays spent. It also refills the 5-hour window if the account has one."
+          "note": "Eligible paid accounts get Fable 5.2 resets. Pro and standard Team seats get one, expiring November 16, 2026 at 11:59 p.m. PT. Max, Ultra and premium seats on Team and legacy seat-based Enterprise get one to three, expiring March 8, 2027 at 11:59 p.m. PT. Paid tenure under 6 months earns one, 6–12 months earns two and over 12 months earns three. Each restores Fable usage on the weekly meter and refills the 5-hour window if available. Eligibility depends on billing and seat membership at launch."
         },
         {
           "id": "2120275296637321476",
@@ -1388,6 +1388,76 @@
           "url": "https://x.com/thsottiaux/status/2120999993079451919",
           "account": "thsottiaux",
           "note": "We shipped some good updates to dots today and the banked reset has been activated and should land in everyones accounts sometime soon!"
+        },
+        {
+          "id": "2125299248782778588",
+          "provider": "codex",
+          "kind": "reset",
+          "delivery": "banked",
+          "reason_tags": [
+            "banked_credit"
+          ],
+          "scope": "all paid",
+          "date": "2026-11-24T18:43:21Z",
+          "url": "https://x.com/thsottiaux/status/2125299248782778588",
+          "account": "thsottiaux",
+          "note": "To all the ChatGPT Business teams out there. We have two small things for you, a banked reset and fast mode at no extra charge through Dec 31. Have fun!"
+        },
+        {
+          "id": "2125853628250599730",
+          "provider": "codex",
+          "kind": "reset",
+          "delivery": "banked",
+          "reason_tags": [
+            "banked_credit"
+          ],
+          "scope": "all paid",
+          "date": "2026-11-26T07:26:16Z",
+          "url": "https://x.com/thsottiaux/status/2125853628250599730",
+          "account": "thsottiaux",
+          "note": "Banked reset is online"
+        },
+        {
+          "id": "2127987172976529572",
+          "provider": "codex",
+          "kind": "reset",
+          "delivery": "immediate",
+          "reason_tags": [
+            "goodwill"
+          ],
+          "scope": "all paid",
+          "date": "2026-12-02T04:44:12Z",
+          "url": "https://x.com/thsottiaux/status/2127987172976529572",
+          "account": "thsottiaux",
+          "note": "Took a while longer to propagate, but all done. Tomorrow, we reset again. Will just say that it will by by EOD and not a specific time to give a little more flexibility."
+        },
+        {
+          "id": "2128395632465576043",
+          "provider": "codex",
+          "kind": "reset",
+          "delivery": "immediate",
+          "reason_tags": [
+            "goodwill"
+          ],
+          "scope": "all paid",
+          "date": "2026-12-03T07:47:17Z",
+          "url": "https://x.com/thsottiaux/status/2128395632465576043",
+          "account": "thsottiaux",
+          "note": "My dot just confirmed that the reset is done"
+        },
+        {
+          "id": "2131602423676641488",
+          "provider": "codex",
+          "kind": "reset",
+          "delivery": "immediate",
+          "reason_tags": [
+            "product_launch"
+          ],
+          "scope": "all paid",
+          "date": "2026-12-12T04:09:55Z",
+          "url": "https://x.com/thsottiaux/status/2131602423676641488",
+          "account": "thsottiaux",
+          "note": "Happy GPT-6.3 Astra day. Reset landed."
         }
       ]
     },
