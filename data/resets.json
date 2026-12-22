@@ -1,7 +1,7 @@
 {
   "meta": {
     "name": "AI Reset Tracker",
-    "generatedAt": "2026-12-21T15:47:02Z",
+    "generatedAt": "2026-12-22T15:47:02Z",
     "attribution": [
       "Claude event catalog adapted from https://claude-resets.com/data/resets.json (with attribution).",
       "Codex announcements curated from https://codex-resets.com/ and @thsottiaux posts; timestamps from announcement times / status IDs.",
@@ -340,6 +340,22 @@
           "url": "https://x.com/ClaudeDevs/status/2120275296637321476",
           "account": "ClaudeDevs",
           "note": "One free full reset for all Pro, Max, Ultra and Team users, across all models and limits, usable until December 10 at 2:00 PM PT. Anthropic offered it to make up for recent issues that used more limits than intended, including Fable resets that did little for users who had already hit their weekly limits across all models."
+        },
+        {
+          "id": "2135099285721289000",
+          "provider": "claude",
+          "kind": "reset",
+          "delivery": "immediate",
+          "reason_tags": [
+            "weekend_holiday",
+            "product_launch",
+            "banked_credit"
+          ],
+          "scope": "Pro, Max, Ultra + Team",
+          "date": "2026-12-21T19:45:12Z",
+          "url": "https://x.com/ClaudeDevs/status/2135099285721289000",
+          "account": "ClaudeDevs",
+          "note": "Gave eligible Pro, Max, Ultra and Team plans that started before December 21 at 10am PT one banked limit reset as part of the holiday usage promotion, to apply in Settings > Usage by December 24 at 11:59pm PT. It clears five-hour and weekly usage, Fable included. The promotion's 2x usage, which runs until January 3 at 4pm PT, is a separate temporary change."
         }
       ]
     },
