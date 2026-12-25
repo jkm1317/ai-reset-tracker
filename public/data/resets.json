@@ -1,7 +1,7 @@
 {
   "meta": {
     "name": "AI Reset Tracker",
-    "generatedAt": "2026-12-24T15:47:04Z",
+    "generatedAt": "2026-12-25T15:47:02Z",
     "attribution": [
       "Claude event catalog adapted from https://claude-resets.com/data/resets.json (with attribution).",
       "Codex announcements curated from https://codex-resets.com/ and @thsottiaux posts; timestamps from announcement times / status IDs.",
@@ -309,7 +309,21 @@
           "date": "2026-09-22T16:44:06Z",
           "url": "https://x.com/ClaudeDevs/status/2102438800836489554",
           "account": "ClaudeDevs",
-          "note": "Launched Opus 5.5 with 20% higher 5-hour session limits, and gave Pro, Max and Team users a banked reset to apply any time until October 22."
+          "note": "Launched Opus 5.5 with 20% higher 5-hour session limits, and gave Pro, Max and Team users a banked reset to apply any time until October 22 at 9am PT."
+        },
+        {
+          "id": "2116220869479428500",
+          "provider": "claude",
+          "kind": "policy",
+          "delivery": "unknown",
+          "reason_tags": [
+            "policy_change"
+          ],
+          "scope": "Ultra",
+          "date": "2026-10-30T17:29:07Z",
+          "url": "https://x.com/claudeai/status/2116220869479428500",
+          "account": "claudeai",
+          "note": "Removed the 5-hour limit for verified Ultra accounts (formerly Max 20x), starting with most existing subscribers. Newer accounts keep a temporary limit until they are verified, and weekly limits stay the same."
         },
         {
           "id": "2119873095129550880",
@@ -339,7 +353,7 @@
           "date": "2026-11-10T21:59:58Z",
           "url": "https://x.com/ClaudeDevs/status/2120275296637321476",
           "account": "ClaudeDevs",
-          "note": "One free full reset for all Pro, Max, Ultra and Team users, across all models and limits, usable until December 10 at 2:00 PM PT. Anthropic offered it to make up for recent issues that used more limits than intended, including Fable resets that did little for users who had already hit their weekly limits across all models."
+          "note": "One free full reset for all Pro, Max, Ultra and Team users, across all models and limits, usable until December 10 at 2:00 PM PT. Anthropic offered it to make up for recently fixed issues that used more limits than intended, and because the Fable resets did little for users who had already hit their weekly limits across all models."
         },
         {
           "id": "2135099285721289000",
@@ -356,6 +370,21 @@
           "url": "https://x.com/ClaudeDevs/status/2135099285721289000",
           "account": "ClaudeDevs",
           "note": "Gave eligible Pro, Max, Ultra and Team plans that started before December 21 at 10am PT one banked limit reset as part of the holiday usage promotion, to apply in Settings > Usage by December 24 at 11:59pm PT. It clears five-hour and weekly usage, Fable included. The promotion's 2x usage, which runs until January 3 at 4pm PT, is a separate temporary change."
+        },
+        {
+          "id": "2135101202266481127",
+          "provider": "claude",
+          "kind": "policy",
+          "delivery": "unknown",
+          "reason_tags": [
+            "weekend_holiday",
+            "policy_change"
+          ],
+          "scope": "paid plans",
+          "date": "2026-12-21T19:52:49Z",
+          "url": "https://x.com/claudeai/status/2135101202266481127",
+          "account": "claudeai",
+          "note": "Raised usage up to 2x for the holidays on eligible Pro, Max, Ultra, Team and seat-based Enterprise plans until January 3 at 4pm PT, for accounts created before December 21 at 10am PT."
         }
       ]
     },
