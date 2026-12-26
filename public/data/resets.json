@@ -1,7 +1,7 @@
 {
   "meta": {
     "name": "AI Reset Tracker",
-    "generatedAt": "2026-12-25T15:47:02Z",
+    "generatedAt": "2026-12-26T15:47:02Z",
     "attribution": [
       "Claude event catalog adapted from https://claude-resets.com/data/resets.json (with attribution).",
       "Codex announcements curated from https://codex-resets.com/ and @thsottiaux posts; timestamps from announcement times / status IDs.",
@@ -1517,6 +1517,20 @@
           "url": "https://x.com/thsottiaux/status/2134413765903069224",
           "account": "thsottiaux",
           "note": "Back to 100%. What will you do this weekend?"
+        },
+        {
+          "id": "2136595292728484104",
+          "provider": "codex",
+          "kind": "reset",
+          "delivery": "immediate",
+          "reason_tags": [
+            "weekend_holiday"
+          ],
+          "scope": "all paid",
+          "date": "2026-12-25T22:49:48Z",
+          "url": "https://x.com/thsottiaux/status/2136595292728484104",
+          "account": "thsottiaux",
+          "note": "Mostly propagated. Second reset landing tomorrow by 4pm PST. Enjoy the holidays."
         }
       ]
     },
