@@ -1,7 +1,7 @@
 {
   "meta": {
     "name": "AI Reset Tracker",
-    "generatedAt": "2026-12-30T15:47:02Z",
+    "generatedAt": "2026-12-31T15:47:03Z",
     "attribution": [
       "Claude event catalog adapted from https://claude-resets.com/data/resets.json (with attribution).",
       "Codex announcements curated from https://codex-resets.com/ and @thsottiaux posts; timestamps from announcement times / status IDs.",
@@ -24,6 +24,50 @@
       "account": "ClaudeDevs",
       "accountUrl": "https://x.com/ClaudeDevs",
       "events": [
+        {
+          "id": "2003558482931597413",
+          "provider": "claude",
+          "kind": "reset",
+          "delivery": "immediate",
+          "reason_tags": [
+            "incident",
+            "weekend_holiday"
+          ],
+          "scope": "all",
+          "date": "2025-12-23T20:09:01Z",
+          "url": "https://x.com/trq212/status/2003558482931597413",
+          "account": "trq212",
+          "note": "Reset rate limits for the holidays while looking into feedback about Opus 4.5, after ruling out inference bugs and large regressions in Claude Code."
+        },
+        {
+          "id": "2027232172810416493",
+          "provider": "claude",
+          "kind": "reset",
+          "delivery": "immediate",
+          "reason_tags": [
+            "incident",
+            "usage_anomaly"
+          ],
+          "scope": "all",
+          "date": "2026-02-27T03:59:48Z",
+          "url": "https://x.com/trq212/status/2027232172810416493",
+          "account": "trq212",
+          "note": "Reset rate limits for all Claude Code users after a prompt caching bug, rolled out a day earlier, used up limits faster than normal. Fixed in v2.1.62."
+        },
+        {
+          "id": "2044839936235553167",
+          "provider": "claude",
+          "kind": "policy",
+          "delivery": "unknown",
+          "reason_tags": [
+            "policy_change"
+          ],
+          "scope": "paid plans",
+          "date": "2026-04-16T18:06:46Z",
+          "url": "https://x.com/bcherny/status/2044839936235553167",
+          "account": "bcherny",
+          "note": "Raised limits for all subscribers to make up for Opus 4.7 using more thinking tokens."
+        },
         {
           "id": "2044868953206612154",
           "provider": "claude",
