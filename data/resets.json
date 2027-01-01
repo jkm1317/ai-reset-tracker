@@ -1,7 +1,7 @@
 {
   "meta": {
     "name": "AI Reset Tracker",
-    "generatedAt": "2026-12-31T15:47:03Z",
+    "generatedAt": "2027-01-01T15:47:02Z",
     "attribution": [
       "Claude event catalog adapted from https://claude-resets.com/data/resets.json (with attribution).",
       "Codex announcements curated from https://codex-resets.com/ and @thsottiaux posts; timestamps from announcement times / status IDs.",
@@ -1631,6 +1631,20 @@
           "url": "https://x.com/thsottiaux/status/2138086935554113935",
           "account": "thsottiaux",
           "note": "OK. We're going, will be propagated by 6pm PST. Last one for a bit, make it count and happy holidays to you all."
+        },
+        {
+          "id": "2138805081932001443",
+          "provider": "codex",
+          "kind": "reset",
+          "delivery": "immediate",
+          "reason_tags": [
+            "goodwill"
+          ],
+          "scope": "all paid",
+          "date": "2027-01-01T01:10:43Z",
+          "url": "https://x.com/thsottiaux/status/2138805081932001443",
+          "account": "thsottiaux",
+          "note": "Happy new year to everyone in Europe and Asia. And soon to the rest of the world. Here is to an amazing 2027 ahead of us. Enjoy a full usage reset to start the year in style."
         }
       ]
     },
